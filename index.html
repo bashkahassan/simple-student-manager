@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manageer - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <h1>Student Grade Manager</h1>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="students.html">Manage Students</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <main class="conatiner">
+        <h2>Dashboard Overview</h2>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p class="stat-number" id="totalStudents">0</p>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Average Grade</h3>
+                <p class="stat-number" id="avgGrade">0%</p>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Highest Grade</h3>
+                <p class="stat-number" id="highestGrade">0%</p>
+            </div>
+            
+            <div class="stat-card">
+                <h3>Lowest Grade</h3>
+                <p class="stat-number" id="lowestGrade">0%</p>
+            </div>
+            
+            <div class="stat-card pass">
+                <h3>Passing Students</h3>
+                <p class="stat-number" id="passingCount">0</p>
+            </div>
+            
+            <div class="stat-card fail">
+                <h3>Failing Students</h3>
+                <p class="stat-number" id="failingCount">0</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
