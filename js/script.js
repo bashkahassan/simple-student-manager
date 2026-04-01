@@ -60,7 +60,10 @@ function hideLoading() {
     loadingSpinner.style.display = 'none';
     document.querySelector('.page-header p').textContent = 'Discover our latest tech products';
 }
-
+function showLoading() {
+    loadingSpinner.style.display = 'block';
+    document.querySelector('.page-header p').textContent = 'Discover our latest tech products';
+}
 // ✅ CREATE SINGLE PRODUCT CARD
 function createProductCard(product) {
     const card = document.createElement('div');
@@ -90,19 +93,27 @@ window.addToCart = function(productId) {
 function renderProducts() {
     console.log(`🎨 Rendering ${products.length} products...`);
     
-    productsContainer.innerHTML = ''; // Clear container
-    
+    productsContainer.innerHTML = ''; 
+    // Clear container
+    //start loader
     products.forEach(product => {
         const card = createProductCard(product);
         productsContainer.appendChild(card);
     });
     
-    hideLoading();
+    ///hideLoading();
     console.log('✅ Products rendered successfully!');
 }
 
 // 🚀 PAGE LOAD
 document.addEventListener('DOMContentLoaded', function() {
+    showLoading();
     console.log('📱 DOM loaded, rendering products...');
-    renderProducts();
+    //strart loader
+    setTimeout(() => {
+        renderProducts();
+    }, 10000);
+ 
+    hideLoading();
+
 });
